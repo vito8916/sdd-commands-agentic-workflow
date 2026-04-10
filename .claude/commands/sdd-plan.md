@@ -6,16 +6,6 @@ Generate the technical implementation plan for the active feature. This is where
 
 $ARGUMENTS
 
-## What This Does
-
-Takes the feature spec and translates it into concrete technical decisions. Creates four artifacts alongside `spec.md`.
-
-**Outputs:**
-- `plan.md` — technical context and project structure
-- `research.md` — resolved technical decisions and rationale
-- `data-model.md` — entities, fields, relationships
-- `contracts/` — interface specs (API, CLI, events, etc.)
-
 ## Execution Steps
 
 ### 1. Read the Template
@@ -75,7 +65,7 @@ For each technical unknown, generate an entry in `research.md`:
 ---
 ```
 
-For rapidly evolving libraries (Next.js App Router, Supabase realtime, Expo SDK, etc.) — note the specific version targeted and any version-specific gotchas.
+For rapidly evolving libraries, note the specific version targeted and any version-specific gotchas.
 
 Resolve all `NEEDS CLARIFICATION` items before writing `plan.md`.
 
@@ -92,7 +82,6 @@ Extract entities from `spec.md` and write `data-model.md`:
 
 | Field | Type | Constraints | Notes |
 |-------|------|-------------|-------|
-| id | uuid | primary key | auto-generated |
 
 **Relationships**:
 - Belongs to: [Entity]
@@ -100,8 +89,6 @@ Extract entities from `spec.md` and write `data-model.md`:
 
 **State Transitions** *(if applicable)*:
 - [state] → [state]: [trigger]
-
----
 ```
 
 ### 8. Phase 1 — Interface Contracts

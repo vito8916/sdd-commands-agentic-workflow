@@ -1,16 +1,10 @@
 # SDD: Tasks
 
-Break the implementation plan into a concrete, dependency-ordered task list. Every task must be specific enough to execute without additional context.
+Break the implementation plan into a concrete, dependency-ordered task list. Every task must be specific enough to execute without additional context. Produces `.sdd/specs/[NNN-feature-slug]/tasks.md`.
 
 ## User Input
 
 $ARGUMENTS
-
-## What This Does
-
-Reads all available design artifacts and produces `tasks.md` — a sequenced checklist organized by user story, with file paths, parallel markers, and phase checkpoints.
-
-**Output**: `.sdd/specs/[NNN-feature-slug]/tasks.md`
 
 ## Execution Steps
 

@@ -6,12 +6,6 @@ Create a feature specification from a natural language description. Focuses on *
 
 $ARGUMENTS
 
-## What This Does
-
-Translates a feature description into a structured spec file. The spec captures user stories (each independently testable), functional requirements, success criteria, and assumptions.
-
-**Output**: `.sdd/specs/{{FEATURE_SLUG}}/spec.md`
-
 ## Immutable Rule
 
 **This command always creates a new feature. It never modifies, edits, or overwrites any existing file under `.sdd/specs/`.**

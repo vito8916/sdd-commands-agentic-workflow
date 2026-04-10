@@ -6,14 +6,6 @@ Generate a custom requirements quality checklist for the active feature. Think o
 
 $ARGUMENTS
 
-## What This Does
-
-Creates or appends to a checklist file under `.sdd/specs/[NNN-feature-slug]/checklists/`. Each item validates the *quality of requirements* — completeness, clarity, consistency, measurability. The `/sdd-implement` command checks these before starting.
-
-**The key distinction:**
-- ❌ "Verify the login button works" — tests implementation
-- ✅ "Are error state requirements defined for failed login attempts?" — tests requirements quality
-
 ## Execution Steps
 
 ### 1. Read the Template
@@ -42,12 +34,6 @@ If `$ARGUMENTS` is empty, default to a general requirements quality checklist.
 
 Only ask if the answers would materially change the checklist content.
 Derive questions from the spec content and request — no pre-baked list.
-
-Examples:
-- "Should this cover requirements completeness only, or also flag ambiguous wording?"
-- "Is this for author self-review or peer review during a PR?"
-- "Should offline/degraded state edge cases be in scope?"
-
 Present each question with a recommended answer. Ask one at a time.
 Skip any question already answered clearly by `$ARGUMENTS`.
 
@@ -102,13 +88,7 @@ Every item must be phrased as a question about requirements quality:
 **Traceability** — can it be traced?
 > "Does each acceptance scenario map to at least one functional requirement?"
 
-**❌ Never write items like:**
-- "Verify the button works correctly"
-- "Test that users can log in"
-- "Confirm error handling is implemented"
-- "Check that the API returns 200"
-
-These test implementation, not requirements.
+**❌ Never write items like:** "Verify the button works correctly" or "Test that users can log in" — these test implementation, not requirements.
 
 ### 9. Traceability on Every Item
 
@@ -146,7 +126,6 @@ When appending, add a `## [YYYY-MM-DD] Addition` heading before new items.
 - [ ] All items phrased as questions about requirements quality, not implementation behavior
 - [ ] ≥80% of items include a traceability reference
 - [ ] CHK IDs are sequential with no duplicates
-- [ ] No implementation-testing language ("verify", "test", "confirm" + behavior)
 
 ### 12. Report
 
