@@ -6,14 +6,6 @@ Cross-artifact consistency check. Read-only analysis that identifies gaps, confl
 
 $ARGUMENTS
 
-## What This Does
-
-Checks the three core artifacts for coverage gaps, orphaned tasks, conflicting statements, vague criteria, and constitution violations.
-
-**This command never modifies any file.** It produces a structured report only.
-
-Run after `/sdd-tasks` and before `/sdd-implement`.
-
 ## Execution Steps
 
 ### 1. Find the Active Feature

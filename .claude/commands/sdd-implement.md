@@ -6,10 +6,6 @@ Execute the task list and build the feature. Works through `tasks.md` phase by p
 
 $ARGUMENTS
 
-## What This Does
-
-Reads `tasks.md` and systematically implements each task in order. Marks each task `[x]` on completion. Provides progress updates and halts cleanly on errors.
-
 ## Pre-Execution: Checklist Gate
 
 Before writing any code, check if `.sdd/specs/[NNN-feature-slug]/checklists/` exists.

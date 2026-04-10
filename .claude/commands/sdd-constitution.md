@@ -6,10 +6,6 @@ Create or update the project constitution — the governing principles that all 
 
 $ARGUMENTS
 
-## What This Does
-
-The constitution lives at `.sdd/memory/constitution.md`. It defines non-negotiable principles, quality gates, and governance rules that every feature must respect.
-
 ## Execution Steps
 
 ### 1. Read the Template

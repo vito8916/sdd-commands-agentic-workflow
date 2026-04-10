@@ -6,16 +6,12 @@ Identify and resolve ambiguities in the current feature spec through structured,
 
 $ARGUMENTS
 
-## What This Does
-
-Scans the active spec for underspecified areas, asks up to 5 targeted questions one at a time, and writes each accepted answer directly back into the spec. The goal: a spec that can be planned and implemented without guesswork.
-
 ## Execution Steps
 
 ### 1. Find the Active Feature
 
 Scan `.sdd/specs/` for the directory with the highest `NNN` prefix containing a `spec.md`.
-Use `$ARGUMENTS` to override if it contains a feature slug or number.
+Use `$ARGUMENTS` to override.
 If no spec exists, halt and tell the user to run `/sdd-specify` first.
 
 ### 2. Load Context
