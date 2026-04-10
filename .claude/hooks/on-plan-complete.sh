@@ -15,10 +15,15 @@ REPO_ROOT=$(git rev-parse --show-toplevel 2>/dev/null || pwd)
 CLAUDE_MD="$REPO_ROOT/CLAUDE.md"
 SPECS_DIR="$REPO_ROOT/.sdd/specs"
 
+# Nothing to do if specs directory doesn't exist yet
+if [[ ! -d "$SPECS_DIR" ]]; then
+  exit 0
+fi
+
 # Find the most recently modified plan.md
 LATEST_PLAN=$(find "$SPECS_DIR" -name "plan.md" -type f 2>/dev/null \
   | xargs ls -t 2>/dev/null \
-  | head -1)
+  | head -1 || true)
 
 if [[ -z "$LATEST_PLAN" ]]; then
   # No plan.md exists yet — nothing to update
